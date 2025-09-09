@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>F1 Lights Out</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="card" role="application" aria-label="F1 Lights Out Reaction Game">
+  <h1>Lights Out Challenge</h1>
+  <p class="hint">Press <strong>Start</strong>, wait for lights out, then click or press <kbd>Space</kbd> as fast as you can.</p>
+
+  <div class="grid" aria-live="polite" aria-atomic="true">
+    <div class="light" id="l1"></div>
+    <div class="light" id="l2"></div>
+    <div class="light" id="l3"></div>
+    <div class="light" id="l4"></div>
+    <div class="light" id="l5"></div>
+  </div>
+
+  <div class="panel">
+    <button id="startBtn">Start</button>
+    <span class="stat" id="status">Ready</span>
+    <span class="stat">Best: <strong id="best">—</strong> ms</span>
+    <span class="stat">Last: <strong id="last">—</strong> ms</span>
+  </div>
+
+  <div class="leaderboard">
+    <h2>🏆 Leaderboard</h2>
+    <ol id="leaderboardList"></ol>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
